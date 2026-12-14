@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Anis Bekri, NIST Guest Researcher and PhD student at Université Grenoble Alpes. Research in AI for networks, world models, and digital twins.">
+<title>Anis Bekri | Research CV</title>
+<style>
+  :root { color-scheme: light; --paper:#f7f6f1; --ink:#172923; --muted:#485950; --accent:#15634f; --line:#cdd7ce; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 system-ui,sans-serif; }
+  a { color:var(--accent); text-underline-offset:.21em; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+  .wrap { width:min(960px,calc(100% - 44px)); margin-inline:auto; }
+  nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px 24px; border-bottom:1px solid var(--line); padding:19px 0; font-size:.9rem; }
+  nav a { color:var(--ink); }
+  nav strong { letter-spacing:.05em; }
+  nav div { display:flex; flex-wrap:wrap; gap:6px 18px; }
+  header { padding:clamp(32px,7vw,72px) 0 34px; }
+  .label { color:var(--accent); font-size:.76rem; font-weight:730; letter-spacing:.13em; text-transform:uppercase; margin:0 0 8px; }
+  h1,h2 { font-family:Georgia,serif; font-weight:normal; line-height:1.07; margin:0; }
+  h1 { font-size:clamp(3.5rem,10vw,6.3rem); letter-spacing:-.065em; }
+  h2 { font-size:clamp(1.7rem,3.5vw,2.4rem); letter-spacing:-.035em; }
+  h3 { font-size:1.06rem; line-height:1.35; margin:0 0 4px; }
+  .role { font-weight:650; margin:18px 0 8px; }
+  .intro { max-width:64ch; color:var(--muted); margin:0 0 18px; }
+  .links { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; }
+  button { font:inherit; color:var(--accent); cursor:pointer; background:none; border:1px solid var(--line); border-radius:6px; padding:3px 10px; }
+  button[hidden] { display:none; }
+  .section { display:grid; grid-template-columns:minmax(175px,.7fr) 2fr; gap:16px 32px; border-top:1px solid var(--line); padding:28px 0; scroll-margin-top:12px; }
+  .entry + .entry { margin-top:19px; padding-top:17px; border-top:1px solid var(--line); }
+  .entry p { margin:4px 0 0; }
+  .meta { color:var(--muted); font-size:.88rem; }
+  footer { border-top:1px solid var(--line); padding:15px 0 28px; color:var(--muted); font-size:.86rem; }
+  @media (max-width:620px) { .section { grid-template-columns:1fr; } .wrap { width:calc(100% - 32px); } }
+  @media print {
+    @page { margin:13mm; }
+    body { background:white; color:#111; font-size:10pt; line-height:1.38; }
+    .wrap { width:100%; }
+    nav,button,footer { display:none; }
+    header { padding:0 0 12px; }
+    h1 { font-size:32pt; }
+    h2 { font-size:15pt; }
+    h3 { font-size:10.5pt; }
+    .role { margin-top:8px; }
+    .intro { margin-bottom:8px; }
+    .section { grid-template-columns:105px 1fr; gap:12px; padding:11px 0; }
+    .entry { break-inside:avoid; }
+    .entry + .entry { margin-top:8px; padding-top:7px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main navigation">
+    <strong>ANIS BEKRI</strong>
+    <div><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a></div>
+  </nav>
+  <header>
+    <p class="label">AI for communication networks</p>
+    <h1>Anis Bekri</h1>
+    <p class="role">Guest Researcher at NIST · PhD Student at Université Grenoble Alpes</p>
+    <p class="intro">I develop and evaluate AI methods for network automation. My work combines large language models, world models, and digital twins to translate operator intent into network designs and plan optical network reconfigurations.</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/anis-bekri-98175217a/">LinkedIn</a>
+      <a href="https://theses.fr/s388524">Thesis record</a>
+      <a href="https://scholar.google.com/citations?user=pD5rhcgAAAAJ">Google Scholar</a>
+      <button id="print-cv" type="button" hidden>Print or save as PDF</button>
+    </div>
+  </header>
+  <main>
+    <section class="section" id="research">
+      <h2>Research</h2>
+      <div>
+        <article class="entry"><h3>LLMs for network automation</h3><p>Translate high-level operator intent into network designs and use retrieval-augmented generation to answer questions grounded in network data and documentation.</p></article>
+        <article class="entry"><h3>World models for optical network digital twins</h3><p>Evaluate whether learned, action-conditioned models can help plan the order of optical service activations while protecting the transmission quality of existing services.</p></article>
+      </div>
+    </section>
+    <section class="section" id="publications">
+      <h2>Publications</h2>
+      <div>
+        <article class="entry"><h3><a href="https://arxiv.org/abs/2610.23827">Quality-of-Transmission Estimation in Quantum Networks: Compute, Simulate, or Learn?</a></h3><p class="meta">arXiv preprint · 2026</p></article>
+        <article class="entry"><h3><a href="https://doi.org/10.1109/AICCSA66935.2025.11315283">Bridging Language Models and Formal Methods for Intent-Driven Optical Network Design</a></h3><p class="meta">IEEE/ACS AICCSA · 2025 · <a href="https://arxiv.org/abs/2509.22834">arXiv</a></p></article>
+        <article class="entry"><h3><a href="https://dblp.org/rec/conf/aiccsa/AbaneBBB25.html">FastRAG: Retrieval Augmented Generation for Semi-structured Data</a></h3><p class="meta">IEEE/ACS AICCSA · 2025</p></article>
+        <article class="entry"><h3><a href="https://www.nist.gov/publications/design-and-implementation-automated-network-traffic-analysis-system-using-elastic-stack">Design and Implementation of an Automated Network Traffic Analysis System using Elastic Stack</a></h3><p class="meta">ACS/IEEE AICCSA · 2023</p></article>
+      </div>
+    </section>
+    <section class="section" id="experience">
+      <h2>Experience</h2>
+      <div>
+        <article class="entry"><h3>Guest Researcher · National Institute of Standards and Technology</h3><p class="meta">Sep 2023 – Present · Gaithersburg, Maryland, USA</p><p>Research on LLMs for intent-driven networking, predictive planning for optical systems, and quality-of-transmission estimation in quantum networks.</p></article>
+        <article class="entry"><h3>Research Intern · National Institute of Standards and Technology</h3><p class="meta">Apr 2023 – Sep 2023 · Gaithersburg, Maryland, USA</p><p>Developed an SVM-based feature selection method for network intrusion detection and evaluated it on the UNSW-NB15 dataset.</p></article>
+        <article class="entry"><h3>Data Management Intern · ANSES</h3><p class="meta">Apr 2021 – Aug 2021 · Maisons-Alfort, France</p><p>Prepared and migrated data from Microsoft Access and BioNumerics to a NoSQL database, focusing on data completeness, uniformity, and consistency.</p></article>
+      </div>
+    </section>
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <div>
+        <article class="entry"><h3>PhD in Computer Science · Université Grenoble Alpes</h3><p class="meta">Apr 2024 – Present · Expected completion Sep 2027</p><p>Thesis on LLMs for reliable digital twin-aided autonomous networks.</p></article>
+        <article class="entry"><h3>Master’s in Computer and Network Systems · Université Paris-Saclay</h3><p class="meta">2023</p></article>
+        <article class="entry"><h3>Bachelor’s degree · Université Paris-Est Créteil</h3><p class="meta">2021</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>Anis Bekri · Research CV</footer>
+</div>
+<script>
+  const printButton = document.querySelector('#print-cv');
+  printButton.hidden = false;
+  printButton.addEventListener('click', () => window.print());
+</script>
+</body>
+</html>
